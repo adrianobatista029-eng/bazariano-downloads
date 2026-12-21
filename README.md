@@ -4,7 +4,7 @@ Aplicativos Android do Bazariano. Baixe pelo celular e abra o arquivo para insta
 
 | App | Versão atual | Download |
 |---|---|---|
-| Bazariano (comprar e vender) | 3.8 | [bazariano-3.8.apk](https://github.com/adrianobatista029-eng/bazariano-downloads/releases/download/bazariano-v3.8/bazariano-3.8.apk) |
+| Bazariano (comprar e vender) | 3.9 | [bazariano-3.9.apk](https://github.com/adrianobatista029-eng/bazariano-downloads/releases/download/bazariano-v3.9/bazariano-3.9.apk) |
 
 Funciona em celulares Android 7.0 ou mais novos, com processador de 64 bits.
 
